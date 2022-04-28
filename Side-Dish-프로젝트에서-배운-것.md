@@ -2,6 +2,11 @@
 
 ## 1. Github 이슈, PR, Actions을 활용한 협업
 
+| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
+| ------------- | ------------- | ------------- | ------------- |
+| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 ### 한 것
 
 - 1분 이상 해결못하는 에러가 있을 경우 이슈에 공유
@@ -11,18 +16,11 @@
 
 ### 왜 그렇게 했고, 어떤 장단점이 있었는가?
 
-***
-(Kai)
-...
+| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
+| ------------- | ------------- | ------------- | ------------- |
+| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-
-***
-
-(Eddy)
-- 되게 큰 리팩토링을 하고 상대방의 코드를 바꿨을 때도 내가 상대방 코드를 Break 하지 않았다는 확신을 가질 수 있었다.
-- ...
-
-***
 
 
 
@@ -38,13 +36,11 @@
 - VM을 만들 때 어떤 점을 고려해야하는지
 - Observer pattern을 구현할 때 어떤 점을 고려해야하는지
 
-***
-(Kai)
-...
+| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
+| ------------- | ------------- | ------------- | ------------- |
+| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-***
-(Eddy)
-...
 
 
 ## 3. Collection View
@@ -56,13 +52,12 @@
 - Diffable DataSource
 
 ### 왜 그렇게 했고, 어떤 장단점이 있었는가?
-***
-(Kai)
-...
 
-***
-(Eddy)
-...
+| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
+| ------------- | ------------- | ------------- | ------------- |
+| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 
 ## 4. Reusable Networking
 ### 한 것
@@ -73,13 +68,11 @@
 - Protocol Extension을 썼을 때의 장점
 - 외부 라이브러리를 썼을 때의 장단점
 
-***
-(Kai)
-...
+| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
+| ------------- | ------------- | ------------- | ------------- |
+| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-***
-(Eddy)
-...
 
 ## 5. Caching
 ### 한 것
@@ -89,10 +82,7 @@
 
 ### 왜 그렇게 했고, 어떤 장단점이 있었는가?
 
-***
-(Kai)
-...
-
-***
-(Eddy)
-...
+| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
+| ------------- | ------------- | ------------- | ------------- |
+| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
