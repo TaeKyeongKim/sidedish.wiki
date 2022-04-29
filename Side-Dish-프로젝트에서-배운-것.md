@@ -96,9 +96,9 @@ final class Observable <T> {
 ```
 
 ### 배운 점
-- **왜 Observable은 struct가 아니라 class여야할까?**
-
-
+- **왜 Observable은 struct가 아니라 class여야할까?** 🔗 [질문](https://github.com/codesquad-members-2022/sidedish/pull/104#discussion_r857087471)
+- 결론: 특정한 데이터의 값 변경을 **지속적으로 관찰하려면 해당 데이터가 '식별가능'해야하고**, 값이 바뀌었다고 해서 새로운 인스턴스가 되어서는 안됨. 따라서 '고유성'을 가지는 레퍼런스 타입이 적합. 
+- 예전에 Notification Center에서 특정 객체를 관찰할 때도 똑같은 현상 발생했었음.
 
 
 # 3. Collection View
