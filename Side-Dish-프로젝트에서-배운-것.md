@@ -102,13 +102,13 @@ final class Observable <T> {
 
 
 # 3. Collection View
- 한 것
 
 
 ## 3-1. 독립적인 섹션/이미지 로딩 + Placeholder View
 
 ### 의사결정
 - contents
+- Kai가 작성할 예정
 
 ### 결정한 이유
 - contents
@@ -120,7 +120,7 @@ final class Observable <T> {
 ## 3-2. Compositional Flow layout
 
 ### 의사결정
-- contents
+- Kai가 작성할 예정
 
 ### 결정한 이유
 - contents
@@ -131,7 +131,8 @@ final class Observable <T> {
 ## 3-3. 특정 헤더 터치 시 다른 헤더도 영향을 받는 버그 해결
 
 ### 의사결정
-- contents
+- Kai가 작성할 예정
+- header만 리로드해야하는 문제.
 
 ### 결정한 이유
 - contents
