@@ -144,7 +144,7 @@ final class Observable <T> {
 
 # 4. 재사용가능한 네트워킹 모듈
 
-## 1-1. Requestable 타입 추상화
+## 4-1. Requestable 타입 추상화
 
 ### 의사결정
 - 요청해야할 리소스나 디코딩 방식이 추가될 때 기존 코드를 수정하지 않고 추가할 수 있도록 protocol 및 extension을 사용해서 추상화했다.
@@ -248,7 +248,7 @@ extension APIRequestable where Response == Data {
 - Requestable 타입을 따르는 mock 객체를 바꿔치기하면 테스트가 편리해진다.
 
 
-## 1-2. Alamofire 라이브러리 사용
+## 4-2. Alamofire 라이브러리 사용
 
 ### 의사결정
 - URLSession과 Alamofire를 둘다 사용할 수 있었으나, Alamofire를 사용함.
@@ -290,7 +290,7 @@ AF.request(url)
 
 ### 배운 점
 - NSCache와 Dictionary의 차이를 알았다.
-- 시간이 없어서 그 이상 깊이 나아가지 못해서 아쉽다.
+- 시간이 없어서 그 이상 깊이 나아가지 못해서 아쉽다. 😭
 - NSCache의 고급 기능을 써보지 못했다.
 - 캐싱이 특정 ViewModel에 의존하는 게 아니라, 마치 외부 저장소에서 가져오는 데이터 흐름과 통일 시켜야할 것 같다고 느꼈다. 
 - 그래서 Caching 역할을 ViewModel이 아닌 Model 쪽에 배치하도록 하고 싶었는데 구현하지 못했다.
