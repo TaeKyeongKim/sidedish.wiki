@@ -1,11 +1,10 @@
-[초안]
 
 # 1. Github 이슈, PR, Actions을 활용한 협업
 
 ## 1.1 테스트, SwiftLint 자동화 
 
 ### 의사결정
-- Github Action: test 하는 workflow 구성하고, push/PR시 trigger 되도록 함## 
+Github Action: test 하는 workflow 구성하고, push/PR시 trigger 되도록 함## 
 
 ### 결정한 이유
 - Kai가 작성할 예정
@@ -16,7 +15,7 @@
 ## 1.2. 1분 규칙 
 
 ### 의사결정
-1분 이상 해결 못하는 에러가 있을 경우 이슈에 반드시 공유하자는 규칙을 세웠음
+1분 이상 해결 못하는 에러가 있을 경우 이슈에 반드시 공유하자는 규칙을 세웠음 🔗 [예시](https://github.com/TaeKyeongKim/sidedish/issues/22)
 
 ### 결정한 이유
 * 혼자서 에러를 잡고 씨름하다보면  에너지 소모가 너무 크고, 팀원도 어떤 상황인지 알기 어려움.
@@ -25,8 +24,9 @@
 ### 배운 점
 * 직접 해보니, 에러 이슈를 '잘 작성'하는 게 어렵고 귀찮음. 그냥 화면 공유를 하고 싶은 마음이 들기는 함.
 * 하지만 명확한 장점도 있음.에러 이슈를 작성하면서, 다른 사람의 시선으로 문제를 정리해보게 됨. 
-* 에러와 관련된 맥락 정보를 정리하면서 쓰는 사람도 이해에 도움이 됨.
+* 에러와 관련된 맥락 정보를 정리하면서** 쓰는 사람이 이해에 도움이 됨.**
 * 강제하는 규칙을 만드는데 충분히 가치가 있었다고 생각함.
+
 
 ## 1.3 팀원간 코드 리뷰 
 
@@ -46,38 +46,73 @@
 
 
 
-## 2. MVVM 아키텍쳐
+# 2. MVVM 아키텍쳐
 
-### 한 것
-- ViewModel을 구성해서 VC와 Binding함.
-- 커스텀 Observable로 Observer pattern을 구현함
+## 2-1. View - ViewModel 역할 분리
 
-### 왜 그렇게 했고, 어떤 장단점이 있었는가?
+### 의사결정
+- Kai가 작성할 예정
+
+### 결정한 이유
+- Kai가 작성할 예정
 - MVVM을 왜 사용하는지
+
+### 배운 점
+- Kai가 작성할 예정
 - VM을 만들 때 어떤 점을 고려해야하는지
-- Observer pattern을 구현할 때 어떤 점을 고려해야하는지
-
-| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
-| ------------- | ------------- | ------------- | ------------- |
-| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 
+## 2-2. 커스텀 Observer Pattern 구현
 
-## 3. Collection View
-### 한 것
-- 서로 독립적인 섹션, 셀, 이미지 로딩
-- Placeholder Cell
-- Header 다같이 움직이는 버그 해결 
-- Compositional Flow Layout
-- Diffable DataSource
+### 의사결정
+- contents
 
-### 왜 그렇게 했고, 어떤 장단점이 있었는가?
+### 결정한 이유
+- contents
 
-| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
-| ------------- | ------------- | ------------- | ------------- |
-| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+### 배운 점
+- contents
+
+
+
+# 3. Collection View
+ 한 것
+
+
+## 3-1. 독립적인 섹션/이미지 로딩 + Placeholder View
+
+### 의사결정
+- contents
+
+### 결정한 이유
+- contents
+
+### 배운 점
+- contents
+- 나중에 Diffable도 써봐야겠당
+
+## 3-2. Compositional Flow layout
+
+### 의사결정
+- contents
+
+### 결정한 이유
+- contents
+
+### 배운 점
+- contents
+
+## 3-3. 특정 헤더 터치 시 다른 헤더도 영향을 받는 버그 해결
+
+### 의사결정
+- contents
+
+### 결정한 이유
+- contents
+
+### 배운 점
+- contents
+
 
 
 ## 4. Reusable Networking
