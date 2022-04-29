@@ -115,30 +115,44 @@ Github Action: test 하는 workflow 구성하고, push/PR시 trigger 되도록 �
 
 
 
-## 4. Reusable Networking
-### 한 것
-- Alamofire를 사용
-- APIRequestable 타입 사용
+# 4. 재사용가능한 네트워킹 모듈
 
-### 왜 그렇게 했고, 어떤 장단점이 있었는가?
-- Protocol Extension을 썼을 때의 장점
-- 외부 라이브러리를 썼을 때의 장단점
+## 1-1. Requestable 타입 추상화
 
-| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
-| ------------- | ------------- | ------------- | ------------- |
-| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+### 의사결정
+- contents
+
+### 결정한 이유
+- contents
+
+### 배운 점
+- contents
+
+## 1-2. Alamofire 라이브러리 사용
+
+### 의사결정
+- contents
+
+### 결정한 이유
+- contents
+
+### 배운 점
+- contents
 
 
-## 5. Caching
-### 한 것
-- NSCache를 사용해 메모리 캐시 구현
+# 5. Caching
+
+## 5-1. NSCache를 사용해 메모리 캐시 구현
+
+### 의사결정
+- contents
+
+### 결정한 이유
+- contents
+
+### 배운 점
+- contents
+
 - (아직 못함) Category 정보 로딩이 끝나면 자동으로 이미지 다운로드
 - (아직 못함) Disk caching
 
-### 왜 그렇게 했고, 어떤 장단점이 있었는가?
-
-| 이름  | 한 것  | 그렇게 한 이유, 느꼈던 장단점, 배운 점 | 추가로 더 배워야한다고 느낀 것
-| ------------- | ------------- | ------------- | ------------- |
-| Kai  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Eddy  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
