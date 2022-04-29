@@ -273,7 +273,7 @@ AF.request(url)
 ```
 
 - 즉, 아직까지는 네트워킹 모듈의 추상화/캡슐화가 익숙하지 않은 상황이어서 Alamofire를 쓰는 게 +가 되지만,
-- URLSession과 Custom type을 사용해서 스스로 Alamofire와 같은 API를 직접 만들 수 있는 수준이 되는 게 더 중요할 것 같다.
+- 장기적으로 URLSession과 Custom type을 사용해서, **Alamofire와 같은 깔끔한 API를 내가 직접 만들 수 있는 수준**이 되는 게 중요하다.
 - 그 정도 수준이 된다면 굳이 써드파티 라이브러리에 의존할 필요는 없겠다.
 
 
